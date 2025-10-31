@@ -1,3 +1,6 @@
+![InputIMG](https://github.com/adityashelke04/Deep_Learning_Digit_Classification/blob/4953b69c76080687f6323861ee8b09547a2063be/MNIST_digit.png)
+
+Output - 3
 # Processing Image Data for Deep Learning
 
 A comprehensive tutorial notebook demonstrating fundamental image preprocessing techniques for deep learning applications using popular Python libraries.
